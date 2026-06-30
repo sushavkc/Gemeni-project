@@ -1,0 +1,9 @@
+PyQt6>=6.6.0
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
+mss>=9.0.0
+pyobjc-framework-Quartz>=10.0; sys_platform == "darwin"
+pyobjc-framework-AVFoundation>=10.0; sys_platform == "darwin"
+pyobjc-framework-CoreMedia>=10.0; sys_platform == "darwin"
+psutil>=5.9.0
+scipy>=1.11.0
